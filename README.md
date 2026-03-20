@@ -195,3 +195,10 @@ Scripts, scenarios, and detection rules are for **educational and lab use only**
 - **Google Red Team** — [https://redteam.google/](https://redteam.google/)  
 - **Elastic Security Labs** — [https://www.elastic.co/security-labs](https://www.elastic.co/security-labs)  
 - **Sigma HQ** — [https://github.com/SigmaHQ/sigma](https://github.com/SigmaHQ/sigma)  
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-20
